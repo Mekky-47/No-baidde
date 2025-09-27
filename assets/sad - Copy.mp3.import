@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dwa4he4e4ed5w"
+path="res://.godot/imported/sad - Copy.mp3-4dae8bcbac1596912ba7f413720ac1ce.mp3str"
+
+[deps]
+
+source_file="res://assets/sad - Copy.mp3"
+dest_files=["res://.godot/imported/sad - Copy.mp3-4dae8bcbac1596912ba7f413720ac1ce.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

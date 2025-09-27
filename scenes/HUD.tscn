@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="HUDScene"]
+[node name="HUD" type="CanvasLayer"]
+
+
+[node name="Label" type="Label" parent="."]
+text = ""
+
+
+[node name="ColorRect" type="ColorRect" parent="."]
+color = Color(0, 0, 0, 0.0)
+rect_size = Vector2(1024, 600)

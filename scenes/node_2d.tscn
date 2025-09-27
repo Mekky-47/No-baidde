@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://dakngm228aix7"]
+
+[ext_resource type="Texture2D" path="res://game assets/cat character2.png" id="1_6e84v"]
+
+[node name="Node2D" type="Node2D"]
+position = Vector2(130, 3475)
+scale = Vector2(-2.3847518, 1.4165676)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(45.287735, -2523)
+scale = Vector2(0.93971795, 1.4079548)
+texture = ExtResource("1_6e84v")
